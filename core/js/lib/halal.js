@@ -27,8 +27,8 @@ export const STATUS_META = {
     },
     unknown: {
         icon: 'i-unknown',
-        label: 'Non renseigné',
-        short: 'Inconnu',
+        label: 'Fiche à compléter',
+        short: 'En cours',
         seal: 'Fiche incomplète',
         description: 'La liste des ingrédients n\'est pas renseignée : impossible de se prononcer.',
     },

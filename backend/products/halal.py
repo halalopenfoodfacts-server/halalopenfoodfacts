@@ -31,7 +31,7 @@ STATUS_LABEL = {
     HALAL: 'Halal',
     HARAM: 'Non conforme',
     DOUBTFUL: 'Douteux',
-    UNKNOWN: 'Non renseigné',
+    UNKNOWN: 'Fiche à compléter',
 }
 
 STATUS_SUMMARY = {

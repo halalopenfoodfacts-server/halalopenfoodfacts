@@ -73,7 +73,7 @@ const DICT = {
     'status.halal': { fr: 'Halal', en: 'Halal', ar: 'حلال', es: 'Halal' },
     'status.haram': { fr: 'Non conforme', en: 'Non-compliant', ar: 'غير مطابق', es: 'No conforme' },
     'status.doubtful': { fr: 'Douteux', en: 'Doubtful', ar: 'مشكوك فيه', es: 'Dudoso' },
-    'status.unknown': { fr: 'Non renseigné', en: 'No information', ar: 'غير محدد', es: 'Sin información' },
+    'status.unknown': { fr: 'Fiche à compléter', en: 'Sheet to complete', ar: 'بطاقة بحاجة إلى إكمال', es: 'Ficha por completar' },
 
     'filters.title': { fr: 'Filtres', en: 'Filters', ar: 'عوامل التصفية', es: 'Filtros' },
     'filters.status': { fr: 'Statut halal', en: 'Halal status', ar: 'حالة الحلال', es: 'Estado halal' },
@@ -159,7 +159,7 @@ const DICT = {
     'ocr.loading': { fr: 'Préparation de la lecture (la première fois seulement)…', en: 'Preparing the reader (first time only)…', ar: 'جارٍ تجهيز القراءة (في المرة الأولى فقط)…', es: 'Preparando la lectura (solo la primera vez)…' },
     'ocr.reading': { fr: 'Lecture du texte…', en: 'Reading the text…', ar: 'جارٍ قراءة النص…', es: 'Leyendo el texto…' },
     'stats.doubtful': { fr: 'douteux', en: 'doubtful', ar: 'مشكوك فيها', es: 'dudosos' },
-    'stats.unknown': { fr: 'non renseignés', en: 'no information', ar: 'غير محددة', es: 'sin información' },
+    'stats.unknown': { fr: 'fiches à compléter', en: 'sheets to complete', ar: 'بطاقات بحاجة إلى إكمال', es: 'fichas por completar' },
     'stats.contributors': { fr: 'contributeurs', en: 'contributors', ar: 'مساهم', es: 'colaboradores' },
     'stats.countries': { fr: 'pays', en: 'countries', ar: 'بلد', es: 'países' },
 };

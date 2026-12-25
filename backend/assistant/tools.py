@@ -103,7 +103,7 @@ def product_url(portal, code):
 
 
 def status_of(classification):
-    """Statut de l'assistant (compatible / ambigu / non conforme / non renseigné) et sa base."""
+    """Statut de l'assistant (compatible / ambigu / non conforme / fiche à compléter) et sa base."""
     status = classification['status']
     if status == HALAL:
         if classification['halal_labels']:
@@ -113,7 +113,7 @@ def status_of(classification):
         return 'ambigu', 'ingrédient d\'origine incertaine ou labels contradictoires'
     if status == HARAM:
         return 'non conforme', 'ingrédient ou label signalant de l\'alcool ou du porc'
-    return 'non renseigné', 'liste des ingrédients absente'
+    return 'fiche à compléter', 'liste des ingrédients absente'
 
 
 def _bounded(queryset_fn):

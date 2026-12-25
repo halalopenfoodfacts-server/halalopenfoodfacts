@@ -76,7 +76,7 @@ class ToolTests(TestCase):
         self.assertEqual(flags, set())
 
     def test_statuses_use_the_assistant_vocabulary(self):
-        expected = {'3000000000001': 'non conforme', '3000000000002': 'ambigu', '3000000000003': 'non renseigné'}
+        expected = {'3000000000001': 'non conforme', '3000000000002': 'ambigu', '3000000000003': 'fiche à compléter'}
         for code, status in expected.items():
             self.assertEqual(tools.get_product('food', code)[0]['statut'], status, code)
         merguez = tools.get_product('food', '3000000000004')[0]
